@@ -14,7 +14,7 @@ export default function Header() {
   ]
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-black/10 backdrop-blur-md border-b border-white/10">
+    <header className="sticky top-4 mx-auto z-50 w-[95%] bg-black/10 backdrop-blur-md border border-white/10 rounded-lg">
       <div className="container mx-auto flex h-16 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2">
           <Mountain className="h-6 w-6 text-primary" />
